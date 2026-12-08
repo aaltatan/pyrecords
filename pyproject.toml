@@ -1,6 +1,6 @@
 [project]
 name = "pyrecords"
-version = "0.3.1"
+version = "0.3.2"
 description = "Read records from Excel or JSON, then order, filter (JSON rules) and group them."
 readme = "README.md"
 license = "MIT"
