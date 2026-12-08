@@ -1,5 +1,7 @@
 # pyrecords
 
+![pyrecords banner](https://raw.githubusercontent.com/aaltatan/pyrecords/main/.github/social-preview.png)
+
 **Documentation: <https://aaltatan.github.io/pyrecords/>**
 
 Read records (`list[dict]`) from Excel or JSON, then order, filter and group them. Extracted
