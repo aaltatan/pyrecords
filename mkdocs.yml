@@ -4,7 +4,7 @@ site_url: https://aaltatan.github.io/pyrecords/
 repo_url: https://github.com/aaltatan/pyrecords
 repo_name: aaltatan/pyrecords
 edit_uri: edit/main/docs/
-copyright: GPL-3.0-or-later
+copyright: MIT
 
 theme:
   name: material

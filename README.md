@@ -34,3 +34,7 @@ Add a reader for another extension:
 @readers.reader("csv")
 def read_csv(filepath: Path) -> Data: ...
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
