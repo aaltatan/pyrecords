@@ -1,3 +1,7 @@
+---
+title: Read, filter, sort and group Excel or JSON records in Python
+---
+
 # pyrecords
 
 **Read records from Excel or JSON, then order, filter and group them.**
